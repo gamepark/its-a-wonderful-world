@@ -1,0 +1,42 @@
+{
+  "option.corruptionAndAscension": {
+    "src": "/options/corruption-and-ascension.webp",
+    "width": 650,
+    "height": 288
+  },
+  "option.warAndPeace": {
+    "src": "/options/war-and-peace.webp",
+    "width": 650,
+    "height": 288
+  },
+  "option.empiresSide.1": {
+    "src": "/options/empires-side-a.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.empiresSide.2": {
+    "src": "/options/empires-side-b.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.empiresSide.3": {
+    "src": "/options/empires-side-c.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.empiresSide.4": {
+    "src": "/options/empires-side-d.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.empiresSide.5": {
+    "src": "/options/empires-side-e.webp",
+    "width": 800,
+    "height": 296
+  },
+  "option.empiresSide.6": {
+    "src": "/options/empires-side-f.webp",
+    "width": 800,
+    "height": 296
+  }
+}
